@@ -11,7 +11,8 @@ Incluiremos los siguientes paquetes:
 - modelo -> Contiene las clases que representan objetos del mundo real. Por ejemplo, Receta, Ingrediente... 
 - interfaces -> Contiene interfaces para que implementen los elementos del modelo.
 - excepciones -> Contiene las excepciones que pueden surgir al ejecutar la aplicación.
-- utilidades -> Contiene utilidades extra que no se enmarcan en otros elementos; por ejemplo, escribir a fichero o leer de fichero. Elementos que se pueden usar en varias de las partes del código.
+- utilidades -> Contiene utilidades extra que no se enmarcan en otros elementos; por ejemplo, escribir a fichero o leer de fichero. 
+- Elementos que se pueden usar en varias de las partes del código.
 
 ## Clase Receta
 
@@ -20,11 +21,16 @@ Crea una clase **abstracta** `Receta`.
 - La clase tendrá los atributos private `nombre` y `tiempoMinutos` y sus getters. Todas las recetas que hereden de esta clase tendrán esos valores.
 - Crea el método abstracto `public void preparar()`.
 - Implementa el método `toString()` de la receta que devuelva el nombre y tiempo de preparación. La firma del método es "public String toString()".
-- Implemnta los métodos `equals` y `hashCode` (puedes generarlos automáticamente desde IntelliJ; para implementarlos, **usa sólo la variable de nombre**. De esta forma, estaremos considerando el contenido del nombre como si fuese el ID de la receta.
+- Implementa los métodos `equals` y `hashCode` (puedes generarlos automáticamente desde IntelliJ;
+- para implementarlos, **usa sólo la variable de nombre**. De esta forma, estaremos considerando el contenido del nombre como si fuese el ID de la receta.
 
 ## Herencia
 
-En nuestro recetario manejamos postres, platos principales y entrantes. Crearemos 3 tipos de recetas: `RecetaPostre`, `RecetaEntrante` y `RecetaPrincipal`. Estas tienen que extender a la clase `Receta` para heredar sus métodos; el método `preparar()` que heredan (y, como era abstracto, tienen obligación de implementar), simplemente imprime por pantalla el tipo de receta y su nombre; por ejemplo, una `RecetaPostre` de nombre *Tarta de queso* imprimirá "Preparando la receta de postre: Tarta de queso". 
+En nuestro recetario manejamos postres, platos principales y entrantes. 
+Crearemos 3 tipos de recetas: `RecetaPostre`, `RecetaEntrante` y `RecetaPrincipal`. 
+Estas tienen que extender a la clase `Receta` para heredar sus métodos; el método `preparar()` que heredan (y, como era abstracto, tienen obligación de implementar), 
+simplemente imprime por pantalla el tipo de receta y su nombre; 
+por ejemplo, una `RecetaPostre` de nombre *Tarta de queso* imprimirá "Preparando la receta de postre: Tarta de queso". 
 
 ## Interfaces 
 
